@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/pg.css">
+    <script type="module" src="js.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="tudo">
+        <div class="padding">
+            <h2>Interruptor Remoto</h2>
+                <div class="botoes">
+                    <button id="ligar">Ligar</button>
+                    <button id="desligar">Desligar</button>
+                </div>
+            <h3 class="status">Status: Carregando...</h3>
+        </div>
+    </div>
+</body>
+
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyCay_dhTjrLOTFk5sD9tJxc0o0x0OD5gkI",
+    authDomain: "projeto-yanes-b9032.firebaseapp.com",
+    databaseURL: "https://projeto-yanes-b9032-default-rtdb.firebaseio.com",
+    projectId: "projeto-yanes-b9032",
+    storageBucket: "projeto-yanes-b9032.firebasestorage.app",
+    messagingSenderId: "1001600893606",
+    appId: "1:1001600893606:web:8bd4b6ece10d3b190a2a67",
+    measurementId: "G-MZ6WDTDP63"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+</html>

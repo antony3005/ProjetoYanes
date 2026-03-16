@@ -1,0 +1,47 @@
+*{
+    margin: 0 auto;
+}
+
+body{
+    background: linear-gradient(90deg, black, #7202bd);
+    justify-content: center;
+}
+
+h2{
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.tudo{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.padding{
+    display: inline-block;
+    padding: 3rem 3rem;
+    background: linear-gradient(to right, rgb(0, 0, 0) 40%, rgb(37, 1, 85));
+    border-radius: 10px;
+}
+
+#ligar{
+    padding: 10px 15px;
+    background-color: green;
+    color: #fff;
+    border-radius: 10px;
+}
+
+#desligar{
+    padding: 10px 15px;
+    background-color: red;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.status{
+    margin-top: 20px;
+    color: #fff;
+}
